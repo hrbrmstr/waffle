@@ -50,7 +50,7 @@ The following functions are implemented:
 ## Installation
 
 ``` r
-install.packages("waffle") # NOTE: CRAN version is 0.7.0
+install.packages("waffle") # NOTE: Not available as at 2025/10/27
 # or
 remotes::install_github("hrbrmstr/waffle")
 ```
@@ -63,14 +63,13 @@ NOTE: To use the ‘remotes’ install options you will need to have the
 ``` r
 library(waffle)
 library(magrittr)
-library(hrbrthemes)
 library(ggplot2)
 library(dplyr)
 library(waffle)
 
 # current verison
 packageVersion("waffle")
-## [1] '1.0.2'
+## [1] '1.0.3'
 ```
 
 ### Some new bits up first
